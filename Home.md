@@ -1,11 +1,11 @@
 # WinDBG Anti-RootKit extension
 
 * [Preface](#preface)
-* [Latest changes](#latest_changes)
-* [Supported targets](#supported_targets)
-* [Sources and build](#sources_and_build)
-    * [Build using VS2010/VS2012](#build_using_VS2010/VS2012)
-    * [Build using BUILD](#build_using_BUILD)
+* [Latest changes](#latest-changes)
+* [Supported targets](#supported-targets)
+* [Sources and build](#sources-and-build)
+    * [Build using VS2010/VS2012](#build-using-VS2010/VS2012)
+    * [Build using BUILD](#build-using-BUILD)
 * [Using](#using)
 
 ## Preface
