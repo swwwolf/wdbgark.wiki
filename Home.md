@@ -1,5 +1,15 @@
 # WinDBG Anti-RootKit extension
 
+* [Preface](#Preface)
+* [#Latest_changes Latest changes]
+* [#Supported_targets Supported targets]
+* [#Sources_and_build Sources and build]
+    * [#Build_using_VS2010/VS2012 Build using VS2010/VS2012]
+    * [#Build_using_BUILD Build using BUILD]
+* [#Using Using]
+* [#FAQ F.A.Q]
+* [#Blog_RSS Blog RSS]
+
 ## Preface
 
 WDBGARK is an extension (dynamic library) for the Microsoft Debugging Tools for Windows (see http://msdn.microsoft.com/en-US/library/windows/hardware/ff551063). It main purpose is to view and analyze anomalies in Windows kernel using kernel debugger.
