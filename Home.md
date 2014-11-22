@@ -1,6 +1,6 @@
 # WinDBG Anti-RootKit extension
 
-* [Preface](#Preface)
+* [Preface](#preface)
 * [#Latest_changes Latest changes]
 * [#Supported_targets Supported targets]
 * [#Sources_and_build Sources and build]
