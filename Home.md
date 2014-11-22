@@ -4,8 +4,8 @@
 * [Latest changes](#latest-changes)
 * [Supported targets](#supported-targets)
 * [Sources and build](#sources-and-build)
-    * [Build using VS2010/VS2012](#build-using-VS2010/VS2012)
-    * [Build using BUILD](#build-using-BUILD)
+    * [Build using VS2010/VS2012](#build-using-vs2010vs2012)
+    * [Build using BUILD](#build-using-build)
 * [Using](#using)
 
 ## Preface
