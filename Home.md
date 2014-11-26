@@ -18,10 +18,6 @@ For the most of the commands kernel-mode connection is required. It's possible t
 
 ## Latest changes
 
-Version: 1.0
-
-Initial release.
-
 Supported commands:
 
 * !scan
