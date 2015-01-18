@@ -5,4 +5,4 @@ system tables, object types and so on. For more user-friendly view extension use
 Feel free to use extension with live kernel-mode debugging or with kernel-mode crash dump analysis (some commands will not work).
 Public symbols are required, so use them, force to reload them, ignore checksum problems, prepare them before analysis and you'll be happy.
 
-[[/images/chain_help_v1_5.jpg]]
+<a href="images/chain_help_v1_5.jpg">[[/images/chain_help_v1_5.jpg]]</a>
