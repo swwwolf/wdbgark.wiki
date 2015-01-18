@@ -5,5 +5,7 @@ kd> !wdbgark.help wa_scan
   /reload - reload,Force to reload symbols
 Scan system (execute all commands)
 ```
-[[/images/wa_scan_start.jpg]]
-[[/images/wa_scan_end.jpg]]
+<a href="images/wa_scan_start.jpg">[[/images/wa_scan_start.jpg]]</a>
+_(Click for larger view.)_
+<a href="images/wa_scan_end.jpg">[[/images/wa_scan_end.jpg]]</a>
+_(Click for larger view.)_
