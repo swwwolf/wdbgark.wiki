@@ -1,3 +1,6 @@
+**Main menu**
+* [Home](https://github.com/swwwolf/wdbgark/wiki)
+
 **Supported commands**
 * [[!wa_scan]]
 * [[!wa_systemcb]]
