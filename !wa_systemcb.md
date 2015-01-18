@@ -9,3 +9,7 @@ kd> !wdbgark.help wa_systemcb
               alpcplog, empcb, ioperf, dbgklkmd
 Output kernel-mode registered callback(s)
 ```
+<a href="images/wa_systemcb_start.jpg">[[/images/wa_systemcb_start.jpg]]</a>
+_(Click for larger view)_
+<a href="images/wa_systemcb_end.jpg">[[/images/wa_systemcb_end.jpg]]</a>
+_(Click for larger view)_
