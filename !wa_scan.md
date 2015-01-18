@@ -6,6 +6,6 @@ kd> !wdbgark.help wa_scan
 Scan system (execute all commands)
 ```
 <a href="images/wa_scan_start.jpg">[[/images/wa_scan_start.jpg]]</a>
-_(Click for larger view.)_
+_(Click for larger view)_
 <a href="images/wa_scan_end.jpg">[[/images/wa_scan_end.jpg]]</a>
-_(Click for larger view.)_
+_(Click for larger view)_
