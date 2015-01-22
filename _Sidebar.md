@@ -15,4 +15,5 @@
 * [[!wa_checkmsr]]
 * [[!wa_idt]]
 * [[!wa_gdt]]
+* [[!wa_haltables]]
 * [[!wa_colorize]]
