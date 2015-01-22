@@ -1,5 +1,6 @@
 **Main menu**
-* [Home](https://github.com/swwwolf/wdbgark/wiki)
+* [Home wiki](https://github.com/swwwolf/wdbgark/wiki)
+* [Home project](https://github.com/swwwolf/wdbgark)
 
 **Supported commands**
 * [[!wa_scan]]
