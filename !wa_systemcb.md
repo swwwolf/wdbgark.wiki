@@ -6,7 +6,7 @@ kd> !wdbgark.help wa_systemcb
               bugcheckaddpages, powersetting, callbackdir, shutdown,
               shutdownlast, drvreinit, bootdrvreinit, fschange, nmi,
               logonsessionroutine, prioritycallback, pnp, lego, debugprint,
-              alpcplog, empcb, ioperf, dbgklkmd
+              alpcplog, empcb, ioperf, dbgklkmd, kdppower, ioptimer
 Output kernel-mode registered callback(s)
 ```
 <a href="images/wa_systemcb_start.jpg">[[/images/wa_systemcb_start.jpg]]</a>
