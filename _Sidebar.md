@@ -1,6 +1,6 @@
 **Main menu**
-* [Home wiki](https://github.com/swwwolf/wdbgark/wiki)
-* [Home project](https://github.com/swwwolf/wdbgark)
+* [Wiki](https://github.com/swwwolf/wdbgark/wiki)
+* [Project](https://github.com/swwwolf/wdbgark)
 * [[TODO]]
 
 **Supported commands**
