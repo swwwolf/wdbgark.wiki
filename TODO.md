@@ -12,5 +12,6 @@
 - [x] Deal with GDT.
 - [x] Code freeze, CppCheck, Coverity Scan.
 - [x] Testing automation.
-- [ ] Branch.
 - [x] Update help and wiki.
+- [ ] Test with live debugging.
+- [ ] Branch.
