@@ -1,5 +1,6 @@
 # TODO list
 ## v2.0
+- [ ] Windows 10 support
 - [ ] Drivers various dispatch tables. NDIS/blah-blah-blah.
 - [ ] Better analyzer.
 - [ ] Tracer for splicing. Universal. KM/UM.
@@ -9,7 +10,7 @@
 
 ## v1.5
 - [x] Deal with GDT.
-- [ ] Code freeze, CppCheck, Coverity Scan.
+- [x] Code freeze, CppCheck, Coverity Scan.
 - [x] Testing automation.
 - [ ] Branch.
 - [x] Update help and wiki.
