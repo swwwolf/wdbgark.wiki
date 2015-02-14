@@ -6,6 +6,7 @@
 - [ ] Tracer for splicing. Universal. KM/UM.
 - [ ] Smart !chkimg
 - [ ] Disassembler
+- [ ] Colorize ASM windows. May be.
 - [ ] ...
 
 ## v1.5
@@ -13,5 +14,5 @@
 - [x] Code freeze, CppCheck, Coverity Scan.
 - [x] Testing automation.
 - [x] Update help and wiki.
-- [ ] Test with live debugging.
+- [x] Test with live debugging.
 - [ ] Branch.
