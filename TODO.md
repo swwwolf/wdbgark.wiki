@@ -15,4 +15,4 @@
 - [x] Testing automation.
 - [x] Update help and wiki.
 - [x] Test with live debugging.
-- [ ] Branch.
+- [x] Branch.
