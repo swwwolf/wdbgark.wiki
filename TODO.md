@@ -1,11 +1,12 @@
 # TODO list
 ## v2.0
-- [ ] Windows 10 support
+- [ ] Windows 10 support.
 - [ ] Drivers various dispatch tables. NDIS/blah-blah-blah.
 - [ ] Better analyzer.
 - [ ] Tracer for splicing. Universal. KM/UM.
-- [ ] Smart !chkimg
-- [ ] Disassembler
+- [ ] Smart !chkimg.
+- [x] Disassembler.
+    - [x] Udis86 added.
 - [ ] Colorize ASM windows. May be.
 - [ ] ...
 
